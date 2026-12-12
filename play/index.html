@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Star Moon 联机入口</title>
+<meta name="theme-color" content="#050b14">
+<style>
+:root{--bg:#050b14;--panel:#0b1827;--line:rgba(148,184,220,.16);--text:#edf6ff;--muted:#91a7bd;--blue:#4a9cff;--cyan:#67d5ff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(700px 420px at 80% -10%,rgba(42,124,255,.16),transparent 65%),#050b14;color:var(--text);font-family:"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;display:flex;align-items:center;justify-content:center;padding:28px 18px}
+.card{width:min(520px,100%);background:linear-gradient(180deg,rgba(13,29,48,.85),rgba(9,19,31,.8));border:1px solid var(--line);border-radius:18px;padding:26px 22px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.tag{font-size:10px;letter-spacing:.18em;color:#9ac8ff;font-weight:700}
+h1{font-size:24px;margin:10px 0 6px;letter-spacing:-.03em}
+p{color:var(--muted);font-size:12.5px;line-height:1.8;margin:8px 0}
+.addr{margin:18px 0 10px;padding:14px 14px;border:1px solid rgba(103,213,255,.25);background:rgba(50,126,255,.08);border-radius:12px;font-family:ui-monospace,Consolas,monospace;font-size:15px;color:var(--cyan);word-break:break-all;line-height:1.6}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+button,a.btn{flex:1;min-width:140px;text-align:center;padding:11px 14px;border-radius:10px;border:1px solid rgba(160,213,255,.4);background:linear-gradient(180deg,#4d9dff,#1d68dc);color:#fff;font-weight:700;font-size:12.5px;cursor:pointer;text-decoration:none}
+button.ghost,a.ghost{background:rgba(255,255,255,.04);border-color:var(--line);color:#cfe4fa}
+.meta{margin-top:16px;font-size:11px;color:#6f8ba5;line-height:1.9}
+.meta b{color:#9fc0df;font-weight:600}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#7fe3b0;box-shadow:0 0 12px #7fe3b0;margin-right:6px;vertical-align:1px}
+</style></head><body>
+<div class="card">
+  <div class="tag">STAR MOON · JOIN</div>
+  <h1>今晚的联机入口</h1>
+  <p><span class="dot"></span>地址每小时自动更新一次。进不去就先刷新这一页，再复制新地址。</p>
+  <div class="addr" id="addr">正在获取当前地址…</div>
+  <div class="row"><button id="copy">复制地址</button><a class="btn ghost" href="https://acmagnus.github.io/star-moon-download/">下载站</a></div>
+  <div class="meta">
+    <div>版本：<b>Minecraft 26.3 · Fabric 0.20.1</b></div>
+    <div>管理员：<b>zhuxia</b>　人数上限：<b>10</b></div>
+    <div>客户端：PCL2 选 26.3 Fabric，mods 放 Star Moon 26.3 的 jar</div>
+    <div id="stamp"></div>
+  </div>
+</div>
+<script>
+async function load(){
+  const el=document.getElementById('addr');
+  try{
+    const r=await fetch('address.txt?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok) throw 0;
+    const t=(await r.text()).trim();
+    const [line,...rest]=t.split('\n');
+    el.textContent=line||'暂无地址';
+    document.getElementById('stamp').textContent=rest.join(' ');
+  }catch(e){ el.textContent='地址获取失败，刷新重试'; }
+}
+document.getElementById('copy').onclick=async()=>{
+  const t=document.getElementById('addr').textContent.trim();
+  try{await navigator.clipboard.writeText(t);document.getElementById('copy').textContent='已复制';setTimeout(()=>document.getElementById('copy').textContent='复制地址',1200);}catch(e){}
+};
+load();setInterval(load,60000);
+</script></body></html>
