@@ -170,7 +170,7 @@
         </div>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <a class="btn" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/star/star-moon-26.3.jar">下载整合包</a>
+        <a class="btn" href="https://acmagnus.github.io/star-moon-download/star/star-moon-26.3.jar">下载整合包</a>
         <a class="btn ghost" href="https://github.com/ACMagnus/star-moon-download/releases/latest">备用线路</a>
       </div>
     </div>
@@ -181,9 +181,9 @@
     <span class="hint">本体与汉化包分开下载，放进同一个 mods 文件夹</span>
   </div>
   <div class="legend">
-    <span>● 默认线路：jsDelivr CDN（国内快）</span>
-    <span>● 备用：GitHub Pages</span>
-    <span>● 镜像：gh-proxy</span>
+    <span>● 默认线路：GitHub Pages（全球 CDN）</span>
+    <span>● 加速：gh-proxy 镜像</span>
+    <span>● 直连：GitHub Raw</span>
   </div>
 
   <div class="grid" id="grid"></div>
@@ -227,8 +227,9 @@
 
 <script>
 const REPO = "ACMagnus/star-moon-download";
-const CDN = `https://cdn.jsdelivr.net/gh/${REPO}@main/`;
+const CDN = `https://acmagnus.github.io/star-moon-download/`;
 const PAGES = `https://acmagnus.github.io/star-moon-download/`;
+const RAW = `https://raw.githubusercontent.com/${REPO}/main/`;
 const PROXY = `https://gh-proxy.com/https://raw.githubusercontent.com/${REPO}/main/`;
 
 const versions = [
@@ -261,8 +262,8 @@ grid.innerHTML = versions.map(v => `
       <a class="btn sm ghost" href="${CDN + v.i18n}" data-name="汉化 ${v.mc}">汉化</a>
     </div>
     <div class="lines">
-      <a href="${PAGES + v.file}">Pages</a>
-      <a href="${PROXY + v.file}">镜像</a>
+      <a href="${PROXY + v.file}">加速</a>
+      <a href="${RAW + v.file}">直连</a>
       <a href="${CDN + v.file}" data-copy>复制直链</a>
     </div>
   </div>
