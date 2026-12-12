@@ -117,7 +117,7 @@ nav.links a.nav-cta:hover{transform:translateY(-1px);filter:brightness(1.08)}
 .section-num{font-family:var(--mono);font-size:11px;color:#5d7c9a;letter-spacing:.1em}
 
 .vtable{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:rgba(9,20,33,.55)}
-.vhead,.vrow{display:grid;grid-template-columns:120px 1fr 76px 104px 104px;gap:12px;align-items:center;padding:8px 20px}
+.vhead,.vrow{display:grid;grid-template-columns:116px 1fr 70px 96px 172px;gap:12px;align-items:center;padding:8px 20px}
 .vhead{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#5f7d99;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
 .vrow{border-bottom:1px solid rgba(148,184,220,.08);transition:.15s}
 .vrow:last-child{border-bottom:none}
@@ -126,9 +126,12 @@ nav.links a.nav-cta:hover{transform:translateY(-1px);filter:brightness(1.08)}
 .vrow .ver em{font-style:normal;font-size:9px;color:#67d5ff;border:1px solid rgba(103,213,255,.3);padding:1px 5px;border-radius:4px;margin-left:6px;vertical-align:1px}
 .vrow .build{font-family:var(--mono);font-size:11.5px;color:#8aa4bd}
 .vrow .java,.vrow .size{font-family:var(--mono);font-size:11px;color:#6f8ba5}
-.vrow .dl,.vrow .i18n{font-size:11.5px}
-.vrow .dl a,.vrow .i18n a{display:block;text-align:center;padding:3px 0;line-height:1.5;border:1px solid transparent;border-radius:7px;transition:.15s}
+.vrow .dl{font-size:11.5px;display:flex;gap:6px;justify-content:flex-end}
+.vrow .i18n{font-size:11.5px}
+.vrow .dl a,.vrow .i18n a{display:block;text-align:center;padding:3px 10px;line-height:1.5;border:1px solid transparent;border-radius:7px;transition:.15s}
 .vrow .dl a{color:#9dc3e6}
+.vrow .dl a.fast{color:#7fe3b0;border:1px solid rgba(127,227,176,.28);background:rgba(127,227,176,.06)}
+.vrow .dl a.fast:hover{color:#04140d;background:#7fe3b0;border-color:#7fe3b0}
 .vrow .dl a:hover{color:#fff;background:rgba(74,156,255,.14);border-color:rgba(74,156,255,.3)}
 .vrow .i18n a{color:#7f97ad}
 .vrow .i18n a:hover{color:#ffd0a8;background:rgba(255,138,61,.1);border-color:rgba(255,138,61,.25)}
@@ -181,6 +184,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;colo
   .vrow .java{grid-area:java}
   .vrow .size{grid-area:size;text-align:right}
   .vrow .dl{grid-area:dl;margin-top:4px}
+  .vrow .dl{gap:8px;justify-content:flex-start}
   .vrow .dl a,.vrow .i18n a{display:inline-block;padding:6px 18px;border:1px solid var(--line);border-radius:6px}
   .vrow .build::before{content:"构建 ";color:#5f7d99}
   .vrow .java::before{content:"Java ";color:#5f7d99}
@@ -229,6 +233,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;colo
   .vrow .build{color:#4c657c}
   .vrow .java,.vrow .size{color:#5d778f}
   .vrow .dl a{color:#1f6fe0}
+  .vrow .dl a.fast{color:#0f7a4e;border-color:rgba(15,122,78,.25);background:rgba(15,122,78,.06)}
   .vrow .dl a:hover{color:#0b1a29;background:rgba(31,111,224,.1);border-color:rgba(31,111,224,.28)}
   .vrow .i18n a{color:#6b8399}
   .vrow .i18n a:hover{color:#a34f14;background:rgba(217,102,31,.08);border-color:rgba(217,102,31,.25)}
@@ -315,30 +320,30 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;colo
       <div>
         <span class="section-num">01 / VERSIONS</span>
         <h2 style="margin-top:10px">从 1.21 到 26.3，一个都不少。</h2>
-        <p>每一行都是一个完整的包，下完直接丢进 mods，不用再找汉化和库。本体来自官方原包，汉化按区间嵌好。</p>
+        <p>每一行都是一个完整的包，下完直接丢进 mods，不用再找汉化和库。本体来自官方原包，汉化按区间嵌好。绿色「高速」走 jsDelivr，国内通常快 2 到 4 倍，下到的是 zip，解压后里面就是同一个 jar。</p>
       </div>
       <span class="muted" style="font-size:11px;font-family:var(--mono)">17 版本 / 12 个包</span>
     </div>
 
     <div class="vtable">
       <div class="vhead"><span>游戏版本</span><span>Meteor 构建</span><span>Java</span><span>大小</span><span>下载</span></div>
-      <div class="vrow"><span class="ver">26.3<em>最新</em></span><span class="build">26.3-55</span><span class="java">25</span><span class="size">10.7 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.3.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">26.2</span><span class="build">26.2-35</span><span class="java">25</span><span class="size">6.6 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.2.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">26.1.2</span><span class="build">26.1.2-42</span><span class="java">25</span><span class="size">4.9 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.1.2.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">26.1.1</span><span class="build">26.1.2-42</span><span class="java">25</span><span class="size">4.9 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.1.2.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">26.1</span><span class="build">26.1.2-42</span><span class="java">25</span><span class="size">4.9 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.1.2.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.11</span><span class="build">1.21.11-86</span><span class="java">21</span><span class="size">4.9 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.11.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.10</span><span class="build">1.21.10-57</span><span class="java">21</span><span class="size">4.8 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.10.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.9</span><span class="build">1.21.10-57</span><span class="java">21</span><span class="size">4.8 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.10.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.8</span><span class="build">1.21.8-69</span><span class="java">21</span><span class="size">4.2 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.8.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.7</span><span class="build">1.21.7-4</span><span class="java">21</span><span class="size">4.2 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.7.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.6</span><span class="build">1.21.6-7</span><span class="java">21</span><span class="size">4.2 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.6.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.5</span><span class="build">1.21.5-54</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.5.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.4</span><span class="build">1.21.4-42</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.4.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.3</span><span class="build">0.5.9</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.2.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.2</span><span class="build">0.5.9</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.2.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21.1</span><span class="build">0.5.8</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.jar" download>下载</a></span></div>
-      <div class="vrow"><span class="ver">1.21</span><span class="build">0.5.8</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.jar" download>下载</a></span></div>
+      <div class="vrow"><span class="ver">26.3<em>最新</em></span><span class="build">26.3-55</span><span class="java">25</span><span class="size">10.7 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.3.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-26.3.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">26.2</span><span class="build">26.2-35</span><span class="java">25</span><span class="size">6.6 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.2.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-26.2.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">26.1.2</span><span class="build">26.1.2-42</span><span class="java">25</span><span class="size">4.9 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.1.2.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-26.1.2.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">26.1.1</span><span class="build">26.1.2-42</span><span class="java">25</span><span class="size">4.9 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.1.2.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-26.1.2.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">26.1</span><span class="build">26.1.2-42</span><span class="java">25</span><span class="size">4.9 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-26.1.2.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-26.1.2.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.11</span><span class="build">1.21.11-86</span><span class="java">21</span><span class="size">4.9 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.11.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.11.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.10</span><span class="build">1.21.10-57</span><span class="java">21</span><span class="size">4.8 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.10.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.10.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.9</span><span class="build">1.21.10-57</span><span class="java">21</span><span class="size">4.8 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.10.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.10.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.8</span><span class="build">1.21.8-69</span><span class="java">21</span><span class="size">4.2 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.8.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.8.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.7</span><span class="build">1.21.7-4</span><span class="java">21</span><span class="size">4.2 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.7.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.7.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.6</span><span class="build">1.21.6-7</span><span class="java">21</span><span class="size">4.2 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.6.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.6.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.5</span><span class="build">1.21.5-54</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.5.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.5.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.4</span><span class="build">1.21.4-42</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.4.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.4.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.3</span><span class="build">0.5.9</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.2.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.2.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.2</span><span class="build">0.5.9</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.2.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.2.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21.1</span><span class="build">0.5.8</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.zip" download>高速</a></span></div>
+      <div class="vrow"><span class="ver">1.21</span><span class="build">0.5.8</span><span class="java">21</span><span class="size">4.1 MB</span><span class="dl"><a href="https://acmagnus.github.io/star-moon-download/packages/star-moon-1.21.jar" download>下载</a><a class="fast" href="https://cdn.jsdelivr.net/gh/ACMagnus/star-moon-download@main/packages/star-moon-1.21.zip" download>高速</a></span></div>
     </div>
 
     <div class="vnote">
@@ -479,7 +484,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;colo
     </details>
     <details>
       <summary>下载慢怎么办？</summary>
-      <p>默认走 GitHub Pages，国内一般能到 1 MB/s 上下。慢的话把链接换成镜像：在地址前加 <code>https://gh-proxy.com/</code> 再接原始 raw 地址，例如 <code>https://gh-proxy.com/https://raw.githubusercontent.com/ACMagnus/star-moon-download/main/packages/star-moon-26.3.jar</code>，实测能快一倍以上。Release 附件也是同一个文件，大小对得上就行。</p>
+      <p>版本表里每行有两个按钮：「下载」走 GitHub Pages，国内一般 1–2 MB/s；绿色「高速」走 jsDelivr，实测 2.6–4.4 MB/s，下到的是 zip，解压后是同一个 jar。<br>还嫌慢就把链接换成 <code>https://gh-proxy.com/</code> 镜像：<code>https://gh-proxy.com/https://raw.githubusercontent.com/ACMagnus/star-moon-download/main/packages/star-moon-26.3.jar</code>，实测 3.7 MB/s。Release 附件也是同一个文件，大小对得上就行。</p>
     </details>
     <details>
       <summary>还要单独装汉化吗？</summary>
