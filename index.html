@@ -189,7 +189,7 @@
   <div class="grid" id="grid"></div>
 
   <div class="note">
-    <b>版本对应说明：</b>1.21 与 1.21.1 共用 0.5.8 构建；1.21.2 与 1.21.3 共用 0.5.9；1.21.9 由 1.21.10-57 构建覆盖（官方声明兼容）；26.1 / 26.1.1 / 26.1.2 共用 26.1.2-42。其余版本均为一对一构建。所有文件均来自 Meteor 官方接口与官方旧版归档，未做任何改动。
+    <b>版本对应说明：</b>1.21 与 1.21.1 共用 0.5.8 构建；1.21.2 与 1.21.3 共用 0.5.9；1.21.9 由 1.21.10-57 构建覆盖（官方声明兼容）；26.1 / 26.1.1 / 26.1.2 共用 26.1.2-42。其余版本均为一对一构建。所有本体均来自 Meteor 官方接口与官方旧版归档，未做任何改动；只有 26.2 / 26.3 汉化包修了一处 JSON 语法错误（详见下方说明）。
   </div>
 
   <div class="section-title" id="guide"><h2>三步装好</h2><span class="hint">第一次用 Fabric 也能看懂</span></div>
@@ -213,12 +213,12 @@
 
   <div class="section-title" id="about"><h2>关于</h2></div>
   <div class="note" style="border-left-color:var(--accent)">
-    本站只做镜像与整理，不分发修改版客户端。Meteor Client 版权归 Meteor Development，汉化由 食我压路（kono_yalu）制作，整合包作者 竹下一刀魂。所有构建均指向官方原始文件，可用 SHA-1 自行校验。<br>
+    26.2 / 26.3 汉化包原文件的 <code>addon-Translate.mixins.json</code> 里数组末尾多了一个逗号，属于非法 JSON，严格解析会在启动阶段直接报错。本站提供的这两个汉化包已去掉该逗号，其余内容原样未动。<br><br>本站只做镜像与整理，不分发修改版客户端。Meteor Client 版权归 Meteor Development，汉化由 食我压路（kono_yalu）制作，整合包作者 竹下一刀魂。所有构建均指向官方原始文件，可用 SHA-1 自行校验。<br>
     使用第三方客户端前请确认所在服务器规则，封号风险自负。
   </div>
 
   <footer>
-    <div>彗星端 · Star Moon 下载站 · <a href="https://github.com/ACMagnus/star-moon-download">GitHub 仓库</a></span></div>
+    <div>彗星端 · Star Moon 下载站 · <a href="https://github.com/ACMagnus/star-moon-download">GitHub 仓库</a></div>
     <div style="margin-top:6px">Meteor Client 官方：<a href="https://meteorclient.com">meteorclient.com</a></div>
   </footer>
 </main>
