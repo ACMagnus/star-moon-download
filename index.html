@@ -152,13 +152,13 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;colo
   .hero-grid{grid-template-columns:1fr;gap:34px}
   .hero{padding-top:120px}
   .vhead{display:none}
-  .vrow{grid-template-columns:1fr 1fr;grid-template-areas:"ver build" "java java" "dl dl";gap:6px 12px;padding:14px 16px}
+  .vrow{grid-template-columns:1fr auto;grid-template-areas:"ver build" "java size" "dl dl";gap:8px 12px;padding:14px 16px}
   .vrow .ver{grid-area:ver}
   .vrow .build{grid-area:build;text-align:right}
   .vrow .java{grid-area:java}
-  .vrow .dl{grid-area:dl}
-  .vrow .size{grid-area:size;text-align:left}
-  .vrow .dl a,.vrow .i18n a{display:inline-block;padding:5px 12px;border:1px solid var(--line);border-radius:6px}
+  .vrow .size{grid-area:size;text-align:right}
+  .vrow .dl{grid-area:dl;margin-top:4px}
+  .vrow .dl a,.vrow .i18n a{display:inline-block;padding:6px 18px;border:1px solid var(--line);border-radius:6px}
   .section-head{flex-direction:column;align-items:flex-start}
 }
 </style>
