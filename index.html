@@ -6,6 +6,16 @@
 <title>Star Moon · 下载站</title>
 <meta name="description" content="Star Moon：Meteor Client 26.3 中文整合包，以及 1.21 到 26.3 全部正式版的原版构建与汉化镜像。">
 <meta name="theme-color" content="#050b14">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://acmagnus.github.io/star-moon-download/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Star Moon">
+<meta property="og:title" content="Star Moon · Meteor 中文整合下载">
+<meta property="og:description" content="1.21 到 26.3 全部正式版，本体、汉化、依赖压成单个 jar，丢进 mods 就能用。">
+<meta property="og:url" content="https://acmagnus.github.io/star-moon-download/">
+<meta property="og:image" content="https://acmagnus.github.io/star-moon-download/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Star Moon","description":"Meteor Client 中文整合包，覆盖 Minecraft 1.21 到 26.3 全部正式版。","applicationCategory":"GameApplication","operatingSystem":"Windows, macOS, Linux","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
 <style>
 :root{
   --bg:#050b14; --bg-2:#071321; --panel:#0b1827; --panel-2:#0d1d30;
@@ -22,6 +32,9 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);lin
 a{color:inherit;text-decoration:none}
 code{font-family:var(--mono)}
 ::selection{background:rgba(74,156,255,.35);color:#fff}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
 
 body::before{
   content:"";position:fixed;inset:0;z-index:-3;pointer-events:none;
@@ -159,6 +172,10 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;colo
   .vrow .size{grid-area:size;text-align:right}
   .vrow .dl{grid-area:dl;margin-top:4px}
   .vrow .dl a,.vrow .i18n a{display:inline-block;padding:6px 18px;border:1px solid var(--line);border-radius:6px}
+  .vrow .build::before{content:"构建 ";color:#5f7d99}
+  .vrow .java::before{content:"Java ";color:#5f7d99}
+  .vrow .size::before{content:"大小 ";color:#5f7d99}
+
   .section-head{flex-direction:column;align-items:flex-start}
 }
 </style>
@@ -394,7 +411,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;colo
     </details>
     <details>
       <summary>下载慢怎么办？</summary>
-      <p>默认走 GitHub Pages，国内一般能到 1 MB/s 上下。慢的话用 Release 附件，或者把域名换成镜像。文件都是同一个，大小对得上就行。</p>
+      <p>默认走 GitHub Pages，国内一般能到 1 MB/s 上下。慢的话把链接换成镜像：在地址前加 <code>https://gh-proxy.com/</code> 再接原始 raw 地址，例如 <code>https://gh-proxy.com/https://raw.githubusercontent.com/ACMagnus/star-moon-download/main/packages/star-moon-26.3.jar</code>，实测能快一倍以上。Release 附件也是同一个文件，大小对得上就行。</p>
     </details>
     <details>
       <summary>还要单独装汉化吗？</summary>
