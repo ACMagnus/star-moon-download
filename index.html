@@ -6,9 +6,9 @@
 <title>Star Moon · 下载站</title>
 <meta name="description" content="Star Moon：Meteor Client 26.3 中文整合包，以及 1.21 到 26.3 全部正式版的原版构建与汉化镜像。">
 <meta name="theme-color" content="#050b14">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#050b14">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f7fd">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050b14">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light dark">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://acmagnus.github.io/star-moon-download/">
@@ -187,6 +187,64 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0 46px;colo
   .vrow .size::before{content:"大小 ";color:#5f7d99}
 
   .section-head{flex-direction:column;align-items:flex-start}
+}
+
+@media(prefers-color-scheme: light){
+  :root{
+    --bg:#f2f7fd;--bg-2:#e9f1fa;--panel:#fff;--panel-2:#f7fafe;
+    --text:#0b1a29;--muted:#5a7288;--soft:#33495e;
+    --line:rgba(23,58,96,.14);--line-strong:rgba(23,58,96,.24);
+    --blue:#1f6fe0;--blue-2:#2f86ff;--cyan:#0a97bd;--orange:#d9661f;
+  }
+  html{background:#f2f7fd;scrollbar-color:#c3d4e6 #f2f7fd}
+  body::before{background:
+    radial-gradient(900px 600px at 78% -10%,rgba(42,124,255,.10),transparent 65%),
+    radial-gradient(800px 500px at 8% 25%,rgba(255,138,61,.06),transparent 65%),
+    linear-gradient(180deg,#f7faff 0%,#eef4fc 48%,#f7faff 100%)}
+  body::after{background-image:linear-gradient(rgba(30,70,120,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,70,120,.05) 1px,transparent 1px)}
+  ::-webkit-scrollbar-track{background:#f2f7fd}
+  ::-webkit-scrollbar-thumb{background:#c3d4e6;border-color:#f2f7fd}
+  ::-webkit-scrollbar-thumb:hover{background:#a9c2da}
+  .nav.scrolled{background:rgba(247,250,255,.82)}
+  .brand .mark::after{background:#f2f7fd}
+  .brand .copy small{color:#5c7793}
+  .brand .tag{color:#1f6fe0;border-color:rgba(31,111,224,.3);background:rgba(31,111,224,.08)}
+  nav.links{color:#3f5a72}
+  nav.links a:hover{color:#0b1a29}
+  .eyebrow{color:#3b6f9e}
+  .grad{background:linear-gradient(100deg,#0b1a29 0%,#1c4d86 45%,#1f6fe0 100%);-webkit-background-clip:text;background-clip:text}
+  .hero .lede{color:#435c72}
+  .hero .sub{color:#5f788f}
+  .btn.ghost{background:rgba(20,60,110,.035);color:#24445f}
+  .btn.ghost:hover{background:rgba(20,60,110,.07);border-color:rgba(31,111,224,.35)}
+  .hero-meta{color:#5f788f}
+  .hero-meta i{background:#7fa3c6}
+  .section-num{color:#4f7397}
+  .vtable{background:rgba(255,255,255,.8)}
+  .vhead{color:#4f7397;background:rgba(15,50,90,.03)}
+  .vrow{border-bottom-color:rgba(23,58,96,.08)}
+  .vrow:hover{background:rgba(31,111,224,.05)}
+  .vrow .ver{color:#0b1a29}
+  .vrow .ver em{color:#0a97bd;border-color:rgba(10,151,189,.3)}
+  .vrow .build{color:#4c657c}
+  .vrow .java,.vrow .size{color:#5d778f}
+  .vrow .dl a{color:#1f6fe0}
+  .vrow .dl a:hover{color:#0b1a29;background:rgba(31,111,224,.1);border-color:rgba(31,111,224,.28)}
+  .vrow .i18n a{color:#6b8399}
+  .vrow .i18n a:hover{color:#a34f14;background:rgba(217,102,31,.08);border-color:rgba(217,102,31,.25)}
+  .vnote{background:rgba(217,102,31,.05);color:#4d657c}
+  .fcard{background:linear-gradient(180deg,#fff,#f6faff)}
+  .fcard .num,.fcard .tail{color:#4f7397}
+  .step{background:rgba(255,255,255,.82)}
+  .step code{background:rgba(15,50,90,.05);color:#174a78}
+  .log{background:rgba(255,255,255,.82)}
+  .log .date{color:#4f7397}
+  .log p code{background:rgba(15,50,90,.05);color:#174a78}
+  .log .tagline{color:#158a5b}
+  .faq summary::after{color:#4f7397}
+  footer{color:#5c748c}
+  .foot a{color:#3a5f85}
+  .vrow .build::before,.vrow .java::before,.vrow .size::before{color:#4f7397}
 }
 </style>
 </head>
